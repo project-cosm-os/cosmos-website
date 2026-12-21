@@ -30,9 +30,11 @@ export const BRAND = {
     The BRAND, deliberately, even though this field feeds the copyright line and
     the schema.org `Organization`.
 
-    The legal entity behind the product is ArivLabs, and it is named in exactly
-    one place: the privacy policy, which is the document that has to say who is
-    accountable for a seller's data. Everywhere else the site is CosmOS AI,
+    The legal entity behind the product is ArivLabs, and it is named in two
+    places. One is the privacy policy, which is the document that has to say
+    who is accountable for a seller's data. The other is the booking panel,
+    because the call a visitor books there is an ArivLabs discovery call and
+    the calendar says so. Everywhere else the site is CosmOS AI,
     because that is what it is called and putting a holding name through the
     metadata would say something about the product that is not the point.
 
