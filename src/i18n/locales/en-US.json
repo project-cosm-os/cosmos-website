@@ -679,8 +679,8 @@
     "subtitle": "Thirty minutes. We walk the ledger, the reconciliation and the journal entries end to end.",
     "tabSchedule": "Schedule a call",
     "tabMessage": "Send a message",
-    "calendlyTitle": "Pick a time",
-    "calendlyDescription": "Choose a slot and we will walk through {{productName}} on demo data, or on a settlement of yours if you would rather.",
+    "calendlyTitle": "Contact ArivLabs for a discovery call",
+    "calendlyDescription": "{{productName}} is built by ArivLabs. Choose a slot for a thirty-minute discovery call and we will walk through {{productName}} on demo data, or on a settlement of yours if you would rather.",
     "formTitle": "Send us a message",
     "formDescription": "Tell us which marketplaces you sell on and who closes your books today. We reply within one working day.",
     "formName": "Full name",
@@ -702,7 +702,7 @@
     "expect3": "What works today, and what is still in build",
     "expect4": "No commitment",
     "schedulerPlaceholder": "The scheduler will appear here once it is connected.",
-    "schedulerTitle": "Book a demo"
+    "schedulerTitle": "ArivLabs discovery call booking calendar"
   },
   "cookieConsent": {
     "message": "We use cookies to improve your experience, analyze site traffic, and personalize content. You can manage your preferences at any time.",
